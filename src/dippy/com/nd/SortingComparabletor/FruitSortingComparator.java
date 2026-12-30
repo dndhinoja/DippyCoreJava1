@@ -9,7 +9,7 @@ public class FruitSortingComparator  {
     public static void main(String[] args) {
         List<FruitComparator> fruitList = new ArrayList<FruitComparator>();
         FruitComparator apple = new FruitComparator(1, "apple", "red");
-        FruitComparator orange = new FruitComparator(3, "orange", "orange");
+        FruitComparator orange = new FruitComparator(3, "orange", "red");
         FruitComparator banana = new FruitComparator(2, "banana", "yellow");
 
         fruitList.add(orange);

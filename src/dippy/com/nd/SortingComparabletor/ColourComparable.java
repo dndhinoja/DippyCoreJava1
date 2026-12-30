@@ -38,18 +38,47 @@ public class ColourComparable implements Comparable<ColourComparable>{
         this.colourCode = colourCode;
     }
 
-    @Override
+    /*@Override
     public boolean equals(Object o) {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
         ColourComparable that = (ColourComparable) o;
         return colourId == that.colourId && colourCode == that.colourCode && colourName.equals(that.colourName);
+    }*/
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+
+        ColourComparable that = (ColourComparable) o;
+
+        return colourName.equals(that.colourName);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(colourId, colourName, colourCode);
+        return colourName.hashCode();
     }
+
+    @Override
+    public String toString() {
+        return "ColourComparable{" +
+                "colourId=" + colourId +
+                ", colourName='" + colourName + '\'' +
+                ", colourCode=" + colourCode +
+                '}';
+    }
+
+   /* @Override
+    public int hashCode() {
+        return Objects.hash(colourId, colourName, colourCode);
+    }*//*
+
+    @Override
+    public int hashCode() {
+        return colourName.hashCode();
+    }*/
 
     @Override
     public int compareTo(ColourComparable o) {

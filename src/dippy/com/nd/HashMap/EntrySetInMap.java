@@ -5,8 +5,11 @@ import java.util.Map;
 
 public class EntrySetInMap {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws ClassNotFoundException {
         HashMap<Integer, String> map = new HashMap<>();
+
+        Class<?> cl = Class.forName("dippy.com.nd.abc.test.Employee");
+        System.out.println(cl+"TEST");
 
         map.put(1, "Java");
         map.put(2, "Python");
